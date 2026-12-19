@@ -1,0 +1,30 @@
+schema_version: '1.0'
+id: 47con-ctf
+name: 47CON
+country: ES
+organizer:
+  name: SUGUS
+  website: null
+website: https://sugusuva.es/ctfd/
+description: 47CON is a capture-the-flag competition organised by SUGUS. The archive contains 1 edition(s), from 2026 to 2026.
+metadata:
+  established_year: 2026
+  recurring: false
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/1579/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 3253
+  url: https://ctftime.org/event/3253/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/47CON
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country manually reviewed and corrected.
