@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: the-hacker-conclave-ctf-2024
+competition_id: the-hacker-conclave-ctf
+year: 2024
+name: TheHackerConclave 2024
+status: completed
+verification: verified
+dates:
+  start: '2024-11-23'
+  end: '2024-11-23'
+statistics:
+  participant_count: 67
+  challenge_count: null
+references:
+- title: CTFtime event 2575
+  url: https://ctftime.org/event/2575/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/TheHackerConclave/2024
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null
