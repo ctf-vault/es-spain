@@ -5,151 +5,151 @@
         {
           "divisions": [],
           "name": "47CON 2026",
-          "path": "competitions/47con/2026",
+          "path": "competitions/47con-ctf/2026",
           "rounds": [
             {
               "challenges": [
                 {
                   "category": "crypto",
-                  "id": "47con-2026-main-crypto-001",
+                  "id": "47con-ctf-2026-main-crypto-001",
                   "name": "None",
-                  "path": "competitions/47con/2026/rounds/main/crypto/001-none",
+                  "path": "competitions/47con-ctf/2026/rounds/main/crypto/001-none",
                   "slug": "001-none"
                 },
                 {
                   "category": "misc",
-                  "id": "47con-2026-main-misc-001",
+                  "id": "47con-ctf-2026-main-misc-001",
                   "name": "SugusKart",
-                  "path": "competitions/47con/2026/rounds/main/misc/001-suguskart",
+                  "path": "competitions/47con-ctf/2026/rounds/main/misc/001-suguskart",
                   "slug": "001-suguskart"
                 },
                 {
                   "category": "osint",
-                  "id": "47con-2026-main-osint-001",
+                  "id": "47con-ctf-2026-main-osint-001",
                   "name": "The_half_truth_fallacy",
-                  "path": "competitions/47con/2026/rounds/main/osint/001-the-half-truth-fallacy",
+                  "path": "competitions/47con-ctf/2026/rounds/main/osint/001-the-half-truth-fallacy",
                   "slug": "001-the-half-truth-fallacy"
                 },
                 {
                   "category": "pwn",
-                  "id": "47con-2026-main-pwn-001",
+                  "id": "47con-ctf-2026-main-pwn-001",
                   "name": "Angelic_Minigolf",
-                  "path": "competitions/47con/2026/rounds/main/pwn/001-angelic-minigolf",
+                  "path": "competitions/47con-ctf/2026/rounds/main/pwn/001-angelic-minigolf",
                   "slug": "001-angelic-minigolf"
                 },
                 {
                   "category": "rev",
-                  "id": "47con-2026-main-rev-001",
+                  "id": "47con-ctf-2026-main-rev-001",
                   "name": "GhostInVault",
-                  "path": "competitions/47con/2026/rounds/main/rev/001-ghostinvault",
+                  "path": "competitions/47con-ctf/2026/rounds/main/rev/001-ghostinvault",
                   "slug": "001-ghostinvault"
                 },
                 {
                   "category": "stego",
-                  "id": "47con-2026-main-stego-001",
+                  "id": "47con-ctf-2026-main-stego-001",
                   "name": "B4C7ERIALCON",
-                  "path": "competitions/47con/2026/rounds/main/stego/001-b4c7erialcon",
+                  "path": "competitions/47con-ctf/2026/rounds/main/stego/001-b4c7erialcon",
                   "slug": "001-b4c7erialcon"
                 }
               ],
               "division_id": null,
               "id": "main",
               "name": "Main",
-              "path": "competitions/47con/2026/rounds/main"
+              "path": "competitions/47con-ctf/2026/rounds/main"
             }
           ],
           "year": 2026
         }
       ],
-      "id": "47con",
+      "id": "47con-ctf",
       "name": "47CON",
-      "path": "competitions/47con"
+      "path": "competitions/47con-ctf"
     },
     {
       "editions": [
         {
           "divisions": [],
           "name": "TheHackerConclave 2024",
-          "path": "competitions/thehackerconclave/2024",
+          "path": "competitions/the-hacker-conclave-ctf/2024",
           "rounds": [
             {
               "challenges": [
                 {
                   "category": "misc",
-                  "id": "thehackerconclave-2024-main-misc-001",
+                  "id": "the-hacker-conclave-ctf-2024-main-misc-001",
                   "name": "arduinopassword1",
-                  "path": "competitions/thehackerconclave/2024/rounds/main/misc/001-arduinopassword1",
+                  "path": "competitions/the-hacker-conclave-ctf/2024/rounds/main/misc/001-arduinopassword1",
                   "slug": "001-arduinopassword1"
                 },
                 {
                   "category": "misc",
-                  "id": "thehackerconclave-2024-main-misc-002",
+                  "id": "the-hacker-conclave-ctf-2024-main-misc-002",
                   "name": "arduinopassword2",
-                  "path": "competitions/thehackerconclave/2024/rounds/main/misc/002-arduinopassword2",
+                  "path": "competitions/the-hacker-conclave-ctf/2024/rounds/main/misc/002-arduinopassword2",
                   "slug": "002-arduinopassword2"
                 },
                 {
                   "category": "misc",
-                  "id": "thehackerconclave-2024-main-misc-003",
+                  "id": "the-hacker-conclave-ctf-2024-main-misc-003",
                   "name": "arduinopassword3",
-                  "path": "competitions/thehackerconclave/2024/rounds/main/misc/003-arduinopassword3",
+                  "path": "competitions/the-hacker-conclave-ctf/2024/rounds/main/misc/003-arduinopassword3",
                   "slug": "003-arduinopassword3"
                 },
                 {
                   "category": "pwn",
-                  "id": "thehackerconclave-2024-main-pwn-001",
+                  "id": "the-hacker-conclave-ctf-2024-main-pwn-001",
                   "name": "pwnc1",
-                  "path": "competitions/thehackerconclave/2024/rounds/main/pwn/001-pwnc1",
+                  "path": "competitions/the-hacker-conclave-ctf/2024/rounds/main/pwn/001-pwnc1",
                   "slug": "001-pwnc1"
                 },
                 {
                   "category": "pwn",
-                  "id": "thehackerconclave-2024-main-pwn-002",
+                  "id": "the-hacker-conclave-ctf-2024-main-pwn-002",
                   "name": "pwnc2",
-                  "path": "competitions/thehackerconclave/2024/rounds/main/pwn/002-pwnc2",
+                  "path": "competitions/the-hacker-conclave-ctf/2024/rounds/main/pwn/002-pwnc2",
                   "slug": "002-pwnc2"
                 },
                 {
                   "category": "pwn",
-                  "id": "thehackerconclave-2024-main-pwn-003",
+                  "id": "the-hacker-conclave-ctf-2024-main-pwn-003",
                   "name": "pwnc3",
-                  "path": "competitions/thehackerconclave/2024/rounds/main/pwn/003-pwnc3",
+                  "path": "competitions/the-hacker-conclave-ctf/2024/rounds/main/pwn/003-pwnc3",
                   "slug": "003-pwnc3"
                 },
                 {
                   "category": "web",
-                  "id": "thehackerconclave-2024-main-web-001",
+                  "id": "the-hacker-conclave-ctf-2024-main-web-001",
                   "name": "web1",
-                  "path": "competitions/thehackerconclave/2024/rounds/main/web/001-web1",
+                  "path": "competitions/the-hacker-conclave-ctf/2024/rounds/main/web/001-web1",
                   "slug": "001-web1"
                 },
                 {
                   "category": "web",
-                  "id": "thehackerconclave-2024-main-web-002",
+                  "id": "the-hacker-conclave-ctf-2024-main-web-002",
                   "name": "web2",
-                  "path": "competitions/thehackerconclave/2024/rounds/main/web/002-web2",
+                  "path": "competitions/the-hacker-conclave-ctf/2024/rounds/main/web/002-web2",
                   "slug": "002-web2"
                 },
                 {
                   "category": "web",
-                  "id": "thehackerconclave-2024-main-web-003",
+                  "id": "the-hacker-conclave-ctf-2024-main-web-003",
                   "name": "web3",
-                  "path": "competitions/thehackerconclave/2024/rounds/main/web/003-web3",
+                  "path": "competitions/the-hacker-conclave-ctf/2024/rounds/main/web/003-web3",
                   "slug": "003-web3"
                 }
               ],
               "division_id": null,
               "id": "main",
               "name": "Main",
-              "path": "competitions/thehackerconclave/2024/rounds/main"
+              "path": "competitions/the-hacker-conclave-ctf/2024/rounds/main"
             }
           ],
           "year": 2024
         }
       ],
-      "id": "thehackerconclave",
+      "id": "the-hacker-conclave-ctf",
       "name": "TheHackerConclave",
-      "path": "competitions/thehackerconclave"
+      "path": "competitions/the-hacker-conclave-ctf"
     }
   ],
   "schema_version": "1.0"
